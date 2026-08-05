@@ -1,0 +1,1263 @@
+[
+    {
+        "name": "Tahun Baharu",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-01-01",
+        "include": [
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Perlis",
+            "Terengganu"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Yang diPertuan Besar Negeri Sembilan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-01-14",
+        "include": [
+            "Negeri Sembilan"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Israk dan Mikraj",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-01-27",
+        "include": [
+            "Kedah",
+            "Negeri Sembilan",
+            "Perlis",
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kelantan",
+            "Melaka",
+            "Pahang",
+            "Perak",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Tahun Baharu Cina",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-01-29",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Tahun Baharu Cina (Hari Kedua)",
+        "federal_holiday": true,
+        "state_holiday": true,
+        "date": "2025-01-30",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Wilayah Persekutuan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-02-01",
+        "include": [
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu"
+        ]
+    },
+    {
+        "name": "Hari Thaipusam",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-02-11",
+        "include": [
+            "Johor",
+            "Negeri Sembilan",
+            "Perak",
+            "Pulau Pinang",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Pahang",
+            "Perlis",
+            "Sabah",
+            "Sarawak",
+            "Terengganu",
+            "Wilayah Persekutuan Labuan"
+        ]
+    },
+    {
+        "name": "Hari Pengisytiharan Tarikh Kemerdekaan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-02-20",
+        "include": [
+            "Melaka"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Awal Ramadan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-03-02",
+        "include": [
+            "Johor",
+            "Kedah"
+        ],
+        "exclude": [
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Ulang Tahun Pertabalan Sultan Terengganu",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-03-04",
+        "include": [
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Nuzul AlQuran",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-03-18",
+        "include": [
+            "Kelantan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka",
+            "Negeri Sembilan",
+            "Sabah",
+            "Sarawak"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Sultan Johor",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-03-23",
+        "include": [
+            "Johor"
+        ],
+        "exclude": [
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Raya Puasa",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-03-31",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Raya Puasa (Hari Kedua)",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-04-01",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Raya Puasa (Hari Ketiga)",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-04-02",
+        "include": [
+            "Melaka"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Good Friday",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-04-18",
+        "include": [
+            "Sabah",
+            "Sarawak"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Sultan Terengganu",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-04-26",
+        "include": [
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Pekerja",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-05-01",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Wesak",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-05-12",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Ulang Tahun Keputeraan Raja Perlis",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-05-17",
+        "include": [
+            "Perlis"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Hol Almarhum Sultan Ahmad Shah ALMusta'in Billah Ibni Almarhum Sultan Abu Bakar",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-05-22",
+        "include": [
+            "Pahang"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Pesta Kaamatan (Pesta Menuai)",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-05-30",
+        "include": [
+            "Sabah",
+            "Wilayah Persekutuan Labuan"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Pesta Kaamatan (Pesta Menuai)",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-05-31",
+        "include": [
+            "Sabah",
+            "Wilayah Persekutuan Labuan"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Perayaan Hari Gawai Dayak",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-06-01",
+        "include": [
+            "Sarawak"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang diPertuan Agong",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-06-02",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Perayaan Hari Gawai Dayak",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-06-02",
+        "include": [
+            "Sarawak"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Arafah",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-06-06",
+        "include": [
+            "Kelantan",
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Raya Qurban",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-06-07",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Raya Qurban (Hari Kedua)",
+        "federal_holiday": true,
+        "state_holiday": true,
+        "date": "2025-06-08",
+        "include": [
+            "Kedah",
+            "Kelantan",
+            "Perlis",
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Sultan Kedah",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-06-22",
+        "include": [
+            "Kedah"
+        ],
+        "exclude": [
+            "Johor",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Awal Muharram (Maal Hijrah)",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-06-27",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-07-07",
+        "include": [
+            "Pulau Pinang"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Jadi Yang diPertua Negeri Pulau Pinang",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-07-12",
+        "include": [
+            "Pulau Pinang"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Kemerdekaan Sarawak",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-07-22",
+        "include": [
+            "Sarawak"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Sultan Pahang",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-07-30",
+        "include": [
+            "Pahang"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Hol Almarhum Sultan Iskandar",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-07-31",
+        "include": [
+            "Johor"
+        ],
+        "exclude": [
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Jadi Yang diPertua Negeri Melaka",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-08-24",
+        "include": [
+            "Melaka"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Kebangsaan",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-08-31",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul)",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-09-05",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Malaysia",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-09-16",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    },
+    {
+        "name": "Hari Keputeraan Sultan Kelantan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-09-29",
+        "include": [
+            "Kelantan"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Sultan Kelantan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-09-30",
+        "include": [
+            "Kelantan"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Jadi Yang diPertua Negeri Sabah",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-10-04",
+        "include": [
+            "Sabah"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Jadi Yang diPertua Negeri Sarawak",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-10-11",
+        "include": [
+            "Sarawak"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Deepavali",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-10-20",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Sarawak"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Sultan Perak",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-11-07",
+        "include": [
+            "Perak"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Keputeraan Sultan Selangor",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-12-11",
+        "include": [
+            "Selangor"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Christmas Eve",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "date": "2025-12-24",
+        "include": [
+            "Sabah"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Hari Krismas",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "date": "2025-12-25",
+        "include": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": []
+    }
+]
