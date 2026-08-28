@@ -1,50 +1,63 @@
-Bil.,Hari Kelepasan Am,Status,Tarikh,Hari,Wilayah Persekutuan Kuala Lumpur,Wilayah Persekutuan Labuan,Wilayah Persekutuan Putrajaya,Johor,Kedah,Kelantan,Melaka,Negeri Sembilan,Pahang,Perak,Perlis,Pulau Pinang,Sabah,Sarawak,Selangor,Terengganu
-1,Tahun Baharu,(N),1 Januari,Khamis,/,/,/,,,,/,/,/,/,,/,/,/,/,
-2,Hari Keputeraan Yang diPertuan Besar Negeri Sembilan,(N),14 Januari,Rabu,,,,,,,,/,,,,,,,,
-3,Israk dan Mikraj,(N),17 Januari,Sabtu,,,,,/,,,/,,,/,,,,,/
-4,Hari Thaipusam,(N),1 Februari,Ahad,/,,/,/,,,,/,,/,,/,,,/,
-5,Hari Wilayah Persekutuan,(N),1 Februari,Ahad,/,/,/,,,,,,,,,,,,,
-6,Tahun Baharu Cina,(P),17 Februari,Selasa,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-7,Tahun Baharu Cina (Hari Kedua),(P) / (N),18 Februari,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-8,Awal Ramadan,(N),19 Februari,Khamis,,,,/,/,,,,,,,,,,,
-9,Hari Pengisytiharan Tarikh Kemerdekaan,(N),20 Februari,Jumaat,,,,,,,/,,,,,,,,,
-10,Hari Ulang Tahun Pertabalan Sultan Terengganu,(N),4 Mac,Rabu,,,,,,,,,,,,,,,,/
-11,Hari Nuzul AlQuran,(N),7 Mac,Sabtu,/,/,/,,,/,,,/,/,/,/,,,/,/
-12,Hari Raya Puasa,(P),21 Mac,Sabtu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-13,Hari Raya Puasa (Hari Kedua),(P),22 Mac,Ahad,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-14,Hari Keputeraan Sultan Johor,(N),23 Mac,Isnin,,,,/,,,,,,,,,,,,
-15,Hari Raya Puasa (Hari Ketiga),(N),23 Mac,Isnin,,,,,,,/,,,,,,,,,
-16,Hari Jadi Yang diPertua Negeri Sabah,(N),30 Mac,Isnin,,,,,,,,,,,,,/,,,
-17,Good Friday,(N),3 April,Jumaat,,,,,,,,,,,,,/,/,,
-18,Hari Keputeraan Sultan Terengganu,(N),26 April,Ahad,,,,,,,,,,,,,,,,/
-19,Hari Pekerja,(P),1 Mei,Jumaat,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-20,Hari Ulang Tahun Keputeraan Raja Perlis,(N),17 Mei,Ahad,,,,,,,,,,,/,,,,,
-21,Hari Hol Almarhum Sultan Ahmad Shah AlMusta'in Billah ibni Almarhum Sultan Abu Bakar,(N),22 Mei,Jumaat,,,,,,,,,/,,,,,,,
-22,Hari Arafah,(N),26 Mei,Selasa,,,,,,/,,,,,,,,,,/
-23,Hari Raya Qurban,(P),27 Mei,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-24,Hari Raya Qurban (Hari Kedua),(P) / (N),28 Mei,Khamis,,,,,/,/,,,,,/,,,,,/
-25,Pesta Kaamatan (Pesta Menuai),(N),30 Mei,Sabtu,,/,,,,,,,,,,,/,,,
-26,Hari Wesak,(P),31 Mei,Ahad,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-27,Pesta Kaamatan (Pesta Menuai),(N),31 Mei,Ahad,,/,,,,,,,,,,,/,,,
-28,Hari Keputeraan Rasmi Seri Paduka Baginda Yang diPertuan Agong,(P),1 Jun,Isnin,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-29,Perayaan Hari Gawai Dayak,(N),1 Jun,Isnin,,,,,,,,,,,,,,/,,
-30,Perayaan Hari Gawai Dayak,(N),2 Jun,Selasa,,,,,,,,,,,,,,/,,
-31,Awal Muharam (Maal Hijrah),(P),17 Jun,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-32,Hari Keputeraan Sultan Kedah,(N),21 Jun,Ahad,,,,,/,,,,,,,,,,,
-33,Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia,(N),7 Julai,Selasa,,,,,,,,,,,,/,,,,
-34,Hari Jadi Yang diPertua Negeri Pulau Pinang,(N),11 Julai,Sabtu,,,,,,,,,,,,/,,,,
-35,Hari Hol Almarhum Sultan Iskandar,(N),21 Julai,Selasa,,,,/,,,,,,,,,,,,
-36,Hari Kemerdekaan Sarawak,(N),22 Julai,Rabu,,,,,,,,,,,,,,/,,
-37,Hari Keputeraan Sultan Pahang,(N),31 Julai,Jumaat,,,,,,,,,/,,,,,,,
-38,Hari Jadi Yang diPertua Negeri Melaka,(N),24 Ogos,Isnin,,,,,,,/,,,,,,,,,
-39,Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul),(P),25 Ogos,Selasa,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-40,Hari Kebangsaan,(P),31 Ogos,Isnin,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-41,Hari Malaysia,(P),16 September,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
-42,Hari Keputeraan Sultan Kelantan,(N),29 September,Selasa,,,,,,/,,,,,,,,,,
-43,Hari Keputeraan Sultan Kelantan,(N),30 September,Rabu,,,,,,/,,,,,,,,,,
-44,Hari Jadi Yang diPertua Negeri Sarawak,(N),10 Oktober,Sabtu,,,,,,,,,,,,,,/,,
-45,Hari Keputeraan Sultan Perak,(N),6 November,Jumaat,,,,,,,,,,/,,,,,,
-46,Hari Deepavali,(P),8 November,Ahad,/,/,/,/,/,/,/,/,/,/,/,/,/,,/,/
-47,Hari Keputeraan Sultan Selangor,(N),11 Disember,Jumaat,,,,,,,,,,,,,,,/,
-48,Christmas Eve,(N),24 Disember,Khamis,,,,,,,,,,,,,/,,,
-49,Hari Krismas,(P),25 Disember,Jumaat,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/
+Bil.,Hari Kelepasan Am,Status,Tarikh,Hari,Wilayah Persekutuan Kuala Lumpur,Wilayah Persekutuan Labuan,Wilayah Persekutuan Putrajaya,Johor,Kedah,Kelantan,Melaka,Negeri Sembilan,Pahang,Perak,Perlis,Pulau Pinang,Sabah,Sarawak,Selangor,Terengganu,Is Replacement
+1,Tahun Baharu,(N),1 Januari,Khamis,/,/,/,,,,/,/,/,/,,/,/,/,/,,False
+2,Hari Keputeraan Yang diPertuan Besar Negeri Sembilan,(N),14 Januari,Rabu,,,,,,,,/,,,,,,,,,False
+3,Israk dan Mikraj,(N),17 Januari,Sabtu,,,,,/,,,/,,,/,,,,,/,False
+4,Cuti Israk dan Mikraj,(N),18 Januari,Ahad,,,,,,,,,,,,,,,,/,True
+5,Hari Thaipusam,(N),1 Februari,Ahad,/,,/,/,,,,/,,/,,/,,,/,,False
+6,Hari Wilayah Persekutuan,(N),1 Februari,Ahad,/,/,/,,,,,,,,,,,,,,False
+7,Cuti Hari Thaipusam,(N),2 Februari,Isnin,/,,/,/,,,,/,,/,,/,,,/,,True
+8,Cuti Hari Wilayah Persekutuan,(N),2 Februari,Isnin,/,/,/,,,,,,,,,,,,,,True
+9,Tahun Baharu Cina,(P),17 Februari,Selasa,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+10,Tahun Baharu Cina (Hari Kedua),(P) / (N),18 Februari,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+11,Awal Ramadan,(N),19 Februari,Khamis,,,,/,/,,,,,,,,,,,,False
+12,Hari Pengisytiharan Tarikh Kemerdekaan,(N),20 Februari,Jumaat,,,,,,,/,,,,,,,,,,False
+13,Hari Ulang Tahun Pertabalan Sultan Terengganu,(N),4 Mac,Rabu,,,,,,,,,,,,,,,,/,False
+14,Hari Nuzul AlQuran,(N),7 Mac,Sabtu,/,/,/,,,/,,,/,/,/,/,,,/,/,False
+15,Cuti Hari Nuzul AlQuran,(N),8 Mac,Ahad,,,,,,/,,,,,,,,,,/,True
+16,Hari Raya Puasa,(P),21 Mac,Sabtu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+17,Hari Raya Puasa (Hari Kedua),(P),22 Mac,Ahad,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+18,Cuti Hari Raya Puasa,(P),23 Mac,Isnin,/,/,/,,,/,,/,/,/,/,/,/,/,/,/,True
+19,Hari Keputeraan Sultan Johor,(N),23 Mac,Isnin,,,,/,,,,,,,,,,,,,False
+20,Hari Raya Puasa (Hari Ketiga),(N),23 Mac,Isnin,,,,,,,/,,,,,,,,,,False
+21,Cuti Hari Raya Puasa,(P),24 Mac,Selasa,,,,/,,,/,,,,,,,,,,True
+22,Hari Jadi Yang diPertua Negeri Sabah,(N),30 Mac,Isnin,,,,,,,,,,,,,/,,,,False
+23,Good Friday,(N),3 April,Jumaat,,,,,,,,,,,,,/,/,,,False
+24,Hari Keputeraan Sultan Terengganu,(N),26 April,Ahad,,,,,,,,,,,,,,,,/,False
+25,Hari Pekerja,(P),1 Mei,Jumaat,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+26,Cuti Hari Pekerja,(P),3 Mei,Ahad,,,,,/,,,,,,,,,,,,True
+27,Hari Ulang Tahun Keputeraan Raja Perlis,(N),17 Mei,Ahad,,,,,,,,,,,/,,,,,,False
+28,Cuti Hari Ulang Tahun Keputeraan Raja Perlis,(N),18 Mei,Isnin,,,,,,,,,,,/,,,,,,True
+29,Hari Hol Almarhum Sultan Ahmad Shah AlMusta'in Billah ibni Almarhum Sultan Abu Bakar,(N),22 Mei,Jumaat,,,,,,,,,/,,,,,,,,False
+30,Hari Arafah,(N),26 Mei,Selasa,,,,,,/,,,,,,,,,,/,False
+31,Hari Raya Qurban,(P),27 Mei,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+32,Hari Raya Qurban (Hari Kedua),(P) / (N),28 Mei,Khamis,,,,,/,/,,,,,/,,,,,/,False
+33,Pesta Kaamatan (Pesta Menuai),(N),30 Mei,Sabtu,,/,,,,,,,,,,,/,,,,False
+34,Hari Wesak,(P),31 Mei,Ahad,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+35,Pesta Kaamatan (Pesta Menuai),(N),31 Mei,Ahad,,/,,,,,,,,,,,/,,,,False
+36,Hari Keputeraan Rasmi Seri Paduka Baginda Yang diPertuan Agong,(P),1 Jun,Isnin,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+37,Perayaan Hari Gawai Dayak,(N),1 Jun,Isnin,,,,,,,,,,,,,,/,,,False
+38,Cuti Hari Wesak,(P),2 Jun,Selasa,/,/,/,/,,,/,/,/,/,/,/,/,,/,,True
+39,Cuti Pesta Kaamatan (Pesta Menuai),(N),2 Jun,Selasa,,/,,,,,,,,,,,/,,,,True
+40,Perayaan Hari Gawai Dayak,(N),2 Jun,Selasa,,,,,,,,,,,,,,/,,,False
+41,Cuti Hari Wesak,(P),3 Jun,Rabu,,,,,,,,,,,,,,/,,,True
+42,Awal Muharam (Maal Hijrah),(P),17 Jun,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+43,Hari Keputeraan Sultan Kedah,(N),21 Jun,Ahad,,,,,/,,,,,,,,,,,,False
+44,Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia,(N),7 Julai,Selasa,,,,,,,,,,,,/,,,,,False
+45,Hari Jadi Yang diPertua Negeri Pulau Pinang,(N),11 Julai,Sabtu,,,,,,,,,,,,/,,,,,False
+46,Hari Hol Almarhum Sultan Iskandar,(N),21 Julai,Selasa,,,,/,,,,,,,,,,,,,False
+47,Hari Kemerdekaan Sarawak,(N),22 Julai,Rabu,,,,,,,,,,,,,,/,,,False
+48,Hari Keputeraan Sultan Pahang,(N),31 Julai,Jumaat,,,,,,,,,/,,,,,,,,False
+49,Hari Jadi Yang diPertua Negeri Melaka,(N),24 Ogos,Isnin,,,,,,,/,,,,,,,,,,False
+50,Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul),(P),25 Ogos,Selasa,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+51,Hari Kebangsaan,(P),31 Ogos,Isnin,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+52,Hari Malaysia,(P),16 September,Rabu,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+53,Hari Keputeraan Sultan Kelantan,(N),29 September,Selasa,,,,,,/,,,,,,,,,,,False
+54,Hari Keputeraan Sultan Kelantan,(N),30 September,Rabu,,,,,,/,,,,,,,,,,,False
+55,Hari Jadi Yang diPertua Negeri Sarawak,(N),10 Oktober,Sabtu,,,,,,,,,,,,,,/,,,False
+56,Hari Keputeraan Sultan Perak,(N),6 November,Jumaat,,,,,,,,,,/,,,,,,,False
+57,Hari Deepavali,(P),8 November,Ahad,/,/,/,/,/,/,/,/,/,/,/,/,/,,/,/,False
+58,Cuti Hari Deepavali,(P),9 November,Isnin,/,/,/,/,,,/,/,/,/,/,/,/,,/,,True
+59,Hari Keputeraan Sultan Selangor,(N),11 Disember,Jumaat,,,,,,,,,,,,,,,/,,False
+60,Christmas Eve,(N),24 Disember,Khamis,,,,,,,,,,,,,/,,,,False
+61,Hari Krismas,(P),25 Disember,Jumaat,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,/,False
+62,Cuti Hari Krismas,(P),27 Disember,Ahad,,,,,/,,,,,,,,,,,,True

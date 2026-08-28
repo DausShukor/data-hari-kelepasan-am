@@ -3,6 +3,7 @@
         "name": "Tahun Baharu",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-01-01",
         "include": [
             "Melaka",
@@ -29,6 +30,7 @@
         "name": "Hari Keputeraan Yang diPertuan Besar Negeri Sembilan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-01-14",
         "include": [
             "Negeri Sembilan"
@@ -55,6 +57,7 @@
         "name": "Israk dan Mikraj",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-01-17",
         "include": [
             "Kedah",
@@ -78,9 +81,37 @@
         ]
     },
     {
+        "name": "Cuti Israk dan Mikraj",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2026-01-18",
+        "include": [
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Hari Thaipusam",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-02-01",
         "include": [
             "Johor",
@@ -107,7 +138,62 @@
         "name": "Hari Wilayah Persekutuan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-02-01",
+        "include": [
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu"
+        ]
+    },
+    {
+        "name": "Cuti Hari Thaipusam",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2026-02-02",
+        "include": [
+            "Johor",
+            "Negeri Sembilan",
+            "Perak",
+            "Pulau Pinang",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Pahang",
+            "Perlis",
+            "Sabah",
+            "Sarawak",
+            "Terengganu",
+            "Wilayah Persekutuan Labuan"
+        ]
+    },
+    {
+        "name": "Cuti Hari Wilayah Persekutuan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2026-02-02",
         "include": [
             "Wilayah Persekutuan Kuala Lumpur",
             "Wilayah Persekutuan Labuan",
@@ -133,6 +219,7 @@
         "name": "Tahun Baharu Cina",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-02-17",
         "include": [
             "Johor",
@@ -158,6 +245,7 @@
         "name": "Tahun Baharu Cina (Hari Kedua)",
         "federal_holiday": true,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-02-18",
         "include": [
             "Johor",
@@ -183,6 +271,7 @@
         "name": "Awal Ramadan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-02-19",
         "include": [
             "Johor",
@@ -209,6 +298,7 @@
         "name": "Hari Pengisytiharan Tarikh Kemerdekaan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-02-20",
         "include": [
             "Melaka"
@@ -235,6 +325,7 @@
         "name": "Hari Ulang Tahun Pertabalan Sultan Terengganu",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-03-04",
         "include": [
             "Terengganu"
@@ -261,6 +352,7 @@
         "name": "Hari Nuzul AlQuran",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-03-07",
         "include": [
             "Kelantan",
@@ -284,9 +376,37 @@
         ]
     },
     {
+        "name": "Cuti Hari Nuzul AlQuran",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2026-03-08",
+        "include": [
+            "Kelantan",
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Hari Raya Puasa",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-03-21",
         "include": [
             "Johor",
@@ -312,6 +432,7 @@
         "name": "Hari Raya Puasa (Hari Kedua)",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-03-22",
         "include": [
             "Johor",
@@ -334,9 +455,37 @@
         "exclude": []
     },
     {
+        "name": "Cuti Hari Raya Puasa",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2026-03-23",
+        "include": [
+            "Kelantan",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka"
+        ]
+    },
+    {
         "name": "Hari Keputeraan Sultan Johor",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-03-23",
         "include": [
             "Johor"
@@ -363,6 +512,7 @@
         "name": "Hari Raya Puasa (Hari Ketiga)",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-03-23",
         "include": [
             "Melaka"
@@ -386,9 +536,37 @@
         ]
     },
     {
+        "name": "Cuti Hari Raya Puasa",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2026-03-24",
+        "include": [
+            "Johor",
+            "Melaka"
+        ],
+        "exclude": [
+            "Kedah",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Hari Jadi Yang diPertua Negeri Sabah",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-03-30",
         "include": [
             "Sabah"
@@ -415,6 +593,7 @@
         "name": "Good Friday",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-04-03",
         "include": [
             "Sabah",
@@ -441,6 +620,7 @@
         "name": "Hari Keputeraan Sultan Terengganu",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-04-26",
         "include": [
             "Terengganu"
@@ -467,6 +647,7 @@
         "name": "Hari Pekerja",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-05-01",
         "include": [
             "Johor",
@@ -489,10 +670,65 @@
         "exclude": []
     },
     {
+        "name": "Cuti Hari Pekerja",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2026-05-03",
+        "include": [
+            "Kedah"
+        ],
+        "exclude": [
+            "Johor",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Hari Ulang Tahun Keputeraan Raja Perlis",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-05-17",
+        "include": [
+            "Perlis"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Cuti Hari Ulang Tahun Keputeraan Raja Perlis",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2026-05-18",
         "include": [
             "Perlis"
         ],
@@ -518,6 +754,7 @@
         "name": "Hari Hol Almarhum Sultan Ahmad Shah AlMusta'in Billah ibni Almarhum Sultan Abu Bakar",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-05-22",
         "include": [
             "Pahang"
@@ -544,6 +781,7 @@
         "name": "Hari Arafah",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-05-26",
         "include": [
             "Kelantan",
@@ -570,6 +808,7 @@
         "name": "Hari Raya Qurban",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-05-27",
         "include": [
             "Johor",
@@ -595,6 +834,7 @@
         "name": "Hari Raya Qurban (Hari Kedua)",
         "federal_holiday": true,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-05-28",
         "include": [
             "Kedah",
@@ -621,6 +861,7 @@
         "name": "Pesta Kaamatan (Pesta Menuai)",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-05-30",
         "include": [
             "Sabah",
@@ -647,6 +888,7 @@
         "name": "Hari Wesak",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-05-31",
         "include": [
             "Johor",
@@ -672,6 +914,7 @@
         "name": "Pesta Kaamatan (Pesta Menuai)",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-05-31",
         "include": [
             "Sabah",
@@ -698,6 +941,7 @@
         "name": "Hari Keputeraan Rasmi Seri Paduka Baginda Yang diPertuan Agong",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-06-01",
         "include": [
             "Johor",
@@ -723,6 +967,7 @@
         "name": "Perayaan Hari Gawai Dayak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-06-01",
         "include": [
             "Sarawak"
@@ -746,10 +991,92 @@
         ]
     },
     {
+        "name": "Cuti Hari Wesak",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2026-06-02",
+        "include": [
+            "Johor",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Kedah",
+            "Kelantan",
+            "Sarawak",
+            "Terengganu"
+        ]
+    },
+    {
+        "name": "Cuti Pesta Kaamatan (Pesta Menuai)",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2026-06-02",
+        "include": [
+            "Sabah",
+            "Wilayah Persekutuan Labuan"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Perayaan Hari Gawai Dayak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-06-02",
+        "include": [
+            "Sarawak"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Cuti Hari Wesak",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2026-06-03",
         "include": [
             "Sarawak"
         ],
@@ -775,6 +1102,7 @@
         "name": "Awal Muharam (Maal Hijrah)",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-06-17",
         "include": [
             "Johor",
@@ -800,6 +1128,7 @@
         "name": "Hari Keputeraan Sultan Kedah",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-06-21",
         "include": [
             "Kedah"
@@ -826,6 +1155,7 @@
         "name": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-07-07",
         "include": [
             "Pulau Pinang"
@@ -852,6 +1182,7 @@
         "name": "Hari Jadi Yang diPertua Negeri Pulau Pinang",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-07-11",
         "include": [
             "Pulau Pinang"
@@ -878,6 +1209,7 @@
         "name": "Hari Hol Almarhum Sultan Iskandar",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-07-21",
         "include": [
             "Johor"
@@ -904,6 +1236,7 @@
         "name": "Hari Kemerdekaan Sarawak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-07-22",
         "include": [
             "Sarawak"
@@ -930,6 +1263,7 @@
         "name": "Hari Keputeraan Sultan Pahang",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-07-31",
         "include": [
             "Pahang"
@@ -956,6 +1290,7 @@
         "name": "Hari Jadi Yang diPertua Negeri Melaka",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-08-24",
         "include": [
             "Melaka"
@@ -982,6 +1317,7 @@
         "name": "Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul)",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-08-25",
         "include": [
             "Johor",
@@ -1007,6 +1343,7 @@
         "name": "Hari Kebangsaan",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-08-31",
         "include": [
             "Johor",
@@ -1032,6 +1369,7 @@
         "name": "Hari Malaysia",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-09-16",
         "include": [
             "Johor",
@@ -1057,6 +1395,7 @@
         "name": "Hari Keputeraan Sultan Kelantan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-09-29",
         "include": [
             "Kelantan"
@@ -1083,6 +1422,7 @@
         "name": "Hari Keputeraan Sultan Kelantan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-09-30",
         "include": [
             "Kelantan"
@@ -1109,6 +1449,7 @@
         "name": "Hari Jadi Yang diPertua Negeri Sarawak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-10-10",
         "include": [
             "Sarawak"
@@ -1135,6 +1476,7 @@
         "name": "Hari Keputeraan Sultan Perak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-11-06",
         "include": [
             "Perak"
@@ -1161,6 +1503,7 @@
         "name": "Hari Deepavali",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-11-08",
         "include": [
             "Johor",
@@ -1184,9 +1527,37 @@
         ]
     },
     {
+        "name": "Cuti Hari Deepavali",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2026-11-09",
+        "include": [
+            "Johor",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Kedah",
+            "Kelantan",
+            "Sarawak",
+            "Terengganu"
+        ]
+    },
+    {
         "name": "Hari Keputeraan Sultan Selangor",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-12-11",
         "include": [
             "Selangor"
@@ -1213,6 +1584,7 @@
         "name": "Christmas Eve",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2026-12-24",
         "include": [
             "Sabah"
@@ -1239,6 +1611,7 @@
         "name": "Hari Krismas",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2026-12-25",
         "include": [
             "Johor",
@@ -1259,5 +1632,32 @@
             "Wilayah Persekutuan Putrajaya"
         ],
         "exclude": []
+    },
+    {
+        "name": "Cuti Hari Krismas",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2026-12-27",
+        "include": [
+            "Kedah"
+        ],
+        "exclude": [
+            "Johor",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
     }
 ]

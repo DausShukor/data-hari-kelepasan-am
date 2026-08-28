@@ -68,9 +68,18 @@ def test_generate_state_ids_covers_all_states_and_is_stable():
 
 def test_generate_state_inserts_contains_all_states():
     state_ids = index.generate_state_ids()
-    sql = index.generate_state_inserts(state_ids)
+    sql = index.generate_state_inserts(state_ids, "2025")
     for state in index.STATE_NAMES:
         assert state in sql
+
+
+def test_generate_state_inserts_marks_johor_friday_holiday_before_2025_only():
+    state_ids = index.generate_state_ids()
+    sql_2024 = index.generate_state_inserts(state_ids, "2024")
+    sql_2025 = index.generate_state_inserts(state_ids, "2025")
+    johor_id = state_ids["Johor"]
+    assert f'({johor_id}, "Johor", "Johor", "J", 1)' in sql_2024
+    assert f'({johor_id}, "Johor", "Johor", "J", 0)' in sql_2025
 
 
 def test_renumber_bil_reassigns_sequential_numbers():
@@ -123,11 +132,228 @@ def test_transform_to_json_marks_federal_and_state_flags():
         "Hari Kelepasan Am": ["Hari Krismas"],
         "Tarikh": ["25 Disember"],
         "Status": ["(P)/(N)"],
+        "Is Replacement": [False],
         **{state: ["/"] for state in index.STATE_NAMES},
     })
     records = index.transform_to_json(df, "2024")
     assert records[0]["federal_holiday"] is True
     assert records[0]["state_holiday"] is True
+    assert records[0]["is_replacement"] is False
     assert records[0]["date"] == "2024-12-25"
     assert records[0]["include"] == sorted(index.STATE_NAMES)
     assert records[0]["exclude"] == []
+
+
+def _make_holiday_row(headers, name, status, tarikh, hari, states):
+    row = {header: None for header in headers}
+    row["Hari Kelepasan Am"] = name
+    row["Status"] = status
+    row["Tarikh"] = tarikh
+    row["Hari"] = hari
+    row["Is Replacement"] = False
+    for state in states:
+        row[state] = "/"
+    return row
+
+
+@pytest.mark.parametrize(
+    "name,expected_root",
+    [
+        ("Hari Raya Puasa (Hari Kedua)", "Hari Raya Puasa"),
+        ("Hari Raya Puasa (Hari Ketiga)", "Hari Raya Puasa"),
+        ("Tahun Baharu Cina (Hari Kedua)", "Tahun Baharu Cina"),
+        ("Hari Krismas", "Hari Krismas"),
+    ],
+)
+def test_strip_to_root_name(name, expected_root):
+    assert index.strip_to_root_name(name) == expected_root
+
+
+def test_state_trigger_weekday_for_kedah_is_friday():
+    assert index.state_trigger_weekday("Kedah", 2025) == index.FRIDAY
+
+
+def test_state_trigger_weekday_for_kelantan_and_terengganu_is_saturday():
+    assert index.state_trigger_weekday("Kelantan", 2025) == index.SATURDAY
+    assert index.state_trigger_weekday("Terengganu", 2025) == index.SATURDAY
+
+
+def test_state_weekend_weekdays_for_friday_holiday_states():
+    for state in index.FRIDAY_HOLIDAY_STATES:
+        assert index.state_weekend_weekdays(state, 2025) == {index.FRIDAY, index.SATURDAY}
+
+
+def test_state_trigger_weekday_for_johor_is_friday_before_2025_only():
+    assert index.state_trigger_weekday("Johor", 2024) == index.FRIDAY
+    assert index.state_trigger_weekday("Johor", 2025) == index.SUNDAY
+
+
+def test_state_weekend_weekdays_for_johor_before_2025_only():
+    assert index.state_weekend_weekdays("Johor", 2024) == {index.FRIDAY, index.SATURDAY}
+    assert index.state_weekend_weekdays("Johor", 2025) == {index.SATURDAY, index.SUNDAY}
+
+
+def test_state_trigger_weekday_and_weekend_for_standard_states():
+    for state in set(index.STATE_NAMES) - index.FRIDAY_HOLIDAY_STATES:
+        assert index.state_trigger_weekday(state, 2025) == index.SUNDAY
+        assert index.state_weekend_weekdays(state, 2025) == {index.SATURDAY, index.SUNDAY}
+
+
+def test_compute_replacement_holidays_sunday_moves_to_monday_excluding_friday_states():
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Kebangsaan", "(P)", "31 Ogos", "Ahad", index.STATE_NAMES)
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2025", headers)
+
+    assert len(result) == 1
+    assert result.iloc[0]["Hari Kelepasan Am"] == "Cuti Hari Kebangsaan"
+    assert result.iloc[0]["Tarikh"] == "1 September"
+    assert result.iloc[0]["Hari"] == "Isnin"
+    assert bool(result.iloc[0]["Is Replacement"]) is True
+    included = [state for state in index.STATE_NAMES if result.iloc[0][state] == "/"]
+    assert set(included) == set(index.STATE_NAMES) - index.FRIDAY_HOLIDAY_STATES
+
+
+def test_compute_replacement_holidays_kedah_friday_triggers_replacement():
+    # Kedah's own SUK circular (Ruj. PSU(K)376-1398 Jld.22(53), 2 Dis 2025) note (i): a holiday
+    # on Jumaat is replaced by the next day.
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Ujian", "(N)", "3 Oktober", "Jumaat", ["Kedah"])
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2025", headers)
+
+    assert len(result) == 1
+    assert result.iloc[0]["Tarikh"] == "5 Oktober"
+    assert result.iloc[0]["Hari"] == "Ahad"
+    assert result.iloc[0]["Kedah"] == "/"
+
+
+def test_compute_replacement_holidays_kedah_saturday_has_no_replacement():
+    # Same circular, note (ii): a holiday on Sabtu is NOT replaced.
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Ujian", "(N)", "4 Oktober", "Sabtu", ["Kedah"])
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2025", headers)
+    assert result.empty
+
+
+def test_compute_replacement_holidays_johor_friday_triggers_replacement_before_2025():
+    # Johor used a Friday-Saturday weekend from 1 Jan 2014 until reverting on 1 Jan 2025, and
+    # followed Kedah's rule while it did: Jumaat triggers a replacement, Sabtu does not.
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Ujian", "(N)", "4 Oktober", "Jumaat", ["Johor"])
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2024", headers)
+
+    assert len(result) == 1
+    assert result.iloc[0]["Tarikh"] == "6 Oktober"
+    assert result.iloc[0]["Johor"] == "/"
+
+
+def test_compute_replacement_holidays_johor_reverts_to_sunday_trigger_from_2025():
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    friday_df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Ujian", "(N)", "3 Oktober", "Jumaat", ["Johor"])
+    ]).reindex(columns=headers, fill_value=None)
+    assert index.compute_replacement_holidays(friday_df, "2025", headers).empty
+
+    sunday_df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Ujian", "(N)", "5 Oktober", "Ahad", ["Johor"])
+    ]).reindex(columns=headers, fill_value=None)
+    result = index.compute_replacement_holidays(sunday_df, "2025", headers)
+    assert len(result) == 1
+    assert result.iloc[0]["Tarikh"] == "6 Oktober"
+    assert result.iloc[0]["Johor"] == "/"
+
+
+def test_compute_replacement_holidays_kelantan_terengganu_saturday_triggers_replacement():
+    # Kelantan Pekeliling Perkhidmatan Bil. 7 Tahun 1996 para 3.2: a holiday on Sabtu is replaced
+    # by the next day; Terengganu follows the same rule (see docstring in index.py for evidence).
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Ujian", "(N)", "4 Oktober", "Sabtu", ["Kelantan", "Terengganu"])
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2025", headers)
+
+    assert len(result) == 1
+    assert result.iloc[0]["Tarikh"] == "5 Oktober"
+    assert result.iloc[0]["Hari"] == "Ahad"
+    assert result.iloc[0]["Kelantan"] == "/"
+    assert result.iloc[0]["Terengganu"] == "/"
+
+
+def test_compute_replacement_holidays_kelantan_terengganu_friday_has_no_replacement():
+    # Same 1996 circular para 3.2: a holiday on Jumaat (first weekly-holiday day) has no cuti ganti.
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Ujian", "(N)", "3 Oktober", "Jumaat", ["Kelantan", "Terengganu"])
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2025", headers)
+    assert result.empty
+
+
+def test_compute_replacement_holidays_skips_date_already_a_holiday_for_state():
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Gawai", "(N)", "1 Jun", "Ahad", ["Sarawak"]),
+        _make_holiday_row(headers, "Hari Gawai (Hari Kedua)", "(N)", "2 Jun", "Isnin", ["Sarawak"]),
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2025", headers)
+
+    assert len(result) == 1
+    assert result.iloc[0]["Tarikh"] == "3 Jun"
+
+
+def test_compute_replacement_holidays_two_same_day_holidays_share_one_replacement_day():
+    # Hari Thaipusam and Hari Wilayah Persekutuan both fall on Ahad 1 Feb 2026 for WP Kuala Lumpur.
+    # Both replacements must land on 2 Februari - neither should cascade past the other's replacement.
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(
+            headers, "Hari Thaipusam", "(N)", "1 Februari", "Ahad", ["Wilayah Persekutuan Kuala Lumpur"]
+        ),
+        _make_holiday_row(
+            headers, "Hari Wilayah Persekutuan", "(N)", "1 Februari", "Ahad", ["Wilayah Persekutuan Kuala Lumpur"]
+        ),
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2026", headers)
+
+    assert len(result) == 2
+    assert set(result["Tarikh"]) == {"2 Februari"}
+    assert set(result["Hari Kelepasan Am"]) == {"Cuti Hari Thaipusam", "Cuti Hari Wilayah Persekutuan"}
+
+
+def test_compute_replacement_holidays_no_trigger_returns_empty():
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Hari Pekerja", "(P)", "1 Mei", "Khamis", index.STATE_NAMES)
+    ]).reindex(columns=headers, fill_value=None)
+
+    result = index.compute_replacement_holidays(df, "2025", headers)
+    assert result.empty
+
+
+def test_generate_mysql_inserts_uses_root_name_translation_for_replacement_rows():
+    state_ids = index.generate_state_ids()
+    headers = index.TABLE_HEADERS + ["Is Replacement"]
+    df = pd.DataFrame([
+        _make_holiday_row(headers, "Cuti Hari Raya Puasa", "(P)", "2 April", "Rabu", ["Johor"])
+    ]).reindex(columns=headers, fill_value=None)
+    df["Is Replacement"] = True
+
+    sql = index.generate_mysql_inserts(df, "2025", state_ids)
+
+    assert '"Cuti Hari Raya Puasa", "Hari Raya Aidilfitri Holiday"' in sql
+    assert ", 1, " in sql

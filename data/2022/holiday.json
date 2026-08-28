@@ -3,6 +3,7 @@
         "name": "Tahun Baru 2022",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-01-01",
         "include": [
             "Melaka",
@@ -29,6 +30,7 @@
         "name": "Hari Keputeraan Yang diPertuan Besar Negeri Sembilan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-01-14",
         "include": [
             "Negeri Sembilan"
@@ -55,6 +57,7 @@
         "name": "Hari Thaipusam",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-01-18",
         "include": [
             "Johor",
@@ -81,6 +84,7 @@
         "name": "Tahun Baru Cina",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-02-01",
         "include": [
             "Johor",
@@ -106,6 +110,7 @@
         "name": "Hari Wilayah Persekutuan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-02-01",
         "include": [
             "Wilayah Persekutuan Kuala Lumpur",
@@ -132,6 +137,7 @@
         "name": "Tahun Baru Cina (Hari Kedua)",
         "federal_holiday": true,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-02-02",
         "include": [
             "Johor",
@@ -157,6 +163,7 @@
         "name": "Israk dan Mikraj",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-03-01",
         "include": [
             "Kedah",
@@ -183,6 +190,7 @@
         "name": "Hari Ulang Tahun Pertabalan Sultan Terengganu",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-03-04",
         "include": [
             "Terengganu"
@@ -209,6 +217,7 @@
         "name": "Hari Keputeraan Sultan Johor",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-03-23",
         "include": [
             "Johor"
@@ -235,6 +244,7 @@
         "name": "Awal Ramadan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-04-03",
         "include": [
             "Johor",
@@ -258,9 +268,37 @@
         ]
     },
     {
+        "name": "Cuti Awal Ramadan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2022-04-04",
+        "include": [
+            "Melaka"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Good Friday",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-04-15",
         "include": [
             "Sabah",
@@ -287,6 +325,7 @@
         "name": "Hari Perisytiharan Melaka Sebagai Bandaraya Bersejarah",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-04-15",
         "include": [
             "Melaka"
@@ -313,6 +352,7 @@
         "name": "Hari Nuzul AlQuran",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-04-19",
         "include": [
             "Kelantan",
@@ -339,6 +379,7 @@
         "name": "Hari Keputeraan Sultan Terengganu",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-04-26",
         "include": [
             "Terengganu"
@@ -365,6 +406,7 @@
         "name": "Hari Pekerja",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-05-01",
         "include": [
             "Johor",
@@ -390,6 +432,7 @@
         "name": "Hari Raya Puasa",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-05-02",
         "include": [
             "Johor",
@@ -415,6 +458,7 @@
         "name": "Hari Raya Puasa (Hari Kedua)",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-05-03",
         "include": [
             "Johor",
@@ -437,9 +481,37 @@
         "exclude": []
     },
     {
+        "name": "Cuti Hari Pekerja",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-05-04",
+        "include": [
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Terengganu"
+        ]
+    },
+    {
         "name": "Hari Wesak",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-05-15",
         "include": [
             "Johor",
@@ -462,9 +534,37 @@
         "exclude": []
     },
     {
+        "name": "Cuti Hari Wesak",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-05-16",
+        "include": [
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Terengganu"
+        ]
+    },
+    {
         "name": "Hari Ulang Tahun Keputeraan Raja Perlis",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-05-17",
         "include": [
             "Perlis"
@@ -491,7 +591,35 @@
         "name": "Hari Hol",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-05-22",
+        "include": [
+            "Pahang"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Cuti Hari Hol",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2022-05-23",
         "include": [
             "Pahang"
         ],
@@ -517,6 +645,7 @@
         "name": "Pesta Kaamatan (Pesta Menuai)",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-05-30",
         "include": [
             "Sabah",
@@ -543,6 +672,7 @@
         "name": "Pesta Kaamatan (Pesta Menuai)",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-05-31",
         "include": [
             "Sabah",
@@ -569,6 +699,7 @@
         "name": "Perayaan Hari Gawai Dayak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-06-01",
         "include": [
             "Sarawak"
@@ -595,6 +726,7 @@
         "name": "Perayaan Hari Gawai Dayak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-06-02",
         "include": [
             "Sarawak"
@@ -621,6 +753,7 @@
         "name": "Hari Keputeraan Seri Paduka Baginda Yang diPertuan Agong",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-06-06",
         "include": [
             "Johor",
@@ -646,6 +779,7 @@
         "name": "Hari Keputeraan Sultan Kedah",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-06-19",
         "include": [
             "Kedah"
@@ -672,6 +806,7 @@
         "name": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-07-07",
         "include": [
             "Pulau Pinang"
@@ -698,6 +833,7 @@
         "name": "Hari Arafah",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-07-09",
         "include": [
             "Terengganu"
@@ -724,6 +860,7 @@
         "name": "Hari Jadi Yang diPertua Negeri Pulau Pinang",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-07-09",
         "include": [
             "Pulau Pinang"
@@ -750,6 +887,7 @@
         "name": "Hari Raya Qurban",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-07-10",
         "include": [
             "Johor",
@@ -772,9 +910,37 @@
         "exclude": []
     },
     {
+        "name": "Cuti Hari Raya Qurban",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-07-11",
+        "include": [
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Perlis",
+            "Terengganu"
+        ]
+    },
+    {
         "name": "Hari Raya Qurban (Hari Kedua)",
         "federal_holiday": true,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-07-11",
         "include": [
             "Kedah",
@@ -798,9 +964,64 @@
         ]
     },
     {
+        "name": "Cuti Hari Raya Qurban",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-07-12",
+        "include": [
+            "Perlis"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Cuti Hari Arafah",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2022-07-12",
+        "include": [
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Hari Kemerdekaan Sarawak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-07-22",
         "include": [
             "Sarawak"
@@ -827,6 +1048,7 @@
         "name": "Awal Muharam (Maal Hijrah)",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-07-30",
         "include": [
             "Johor",
@@ -849,9 +1071,37 @@
         "exclude": []
     },
     {
+        "name": "Cuti Awal Muharam (Maal Hijrah)",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-07-31",
+        "include": [
+            "Kelantan",
+            "Terengganu"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Hari Keputeraan Sultan Pahang",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-08-01",
         "include": [
             "Pahang"
@@ -878,6 +1128,7 @@
         "name": "Hari Jadi Yang diPertua Negeri Melaka",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-08-24",
         "include": [
             "Melaka"
@@ -904,6 +1155,7 @@
         "name": "Hari Kebangsaan",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-08-31",
         "include": [
             "Johor",
@@ -929,6 +1181,7 @@
         "name": "Hari Hol Almarhum Sultan Iskandar",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-09-03",
         "include": [
             "Johor"
@@ -955,6 +1208,7 @@
         "name": "Hari Malaysia",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-09-16",
         "include": [
             "Johor",
@@ -977,9 +1231,37 @@
         "exclude": []
     },
     {
+        "name": "Cuti Hari Malaysia",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-09-18",
+        "include": [
+            "Johor",
+            "Kedah"
+        ],
+        "exclude": [
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
         "name": "Hari Jadi Yang diPertua Negeri Sabah",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-10-01",
         "include": [
             "Sabah"
@@ -1006,6 +1288,7 @@
         "name": "Hari Jadi Yang diPertua Negeri Sarawak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-10-08",
         "include": [
             "Sarawak"
@@ -1032,6 +1315,7 @@
         "name": "Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul)",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-10-09",
         "include": [
             "Johor",
@@ -1054,9 +1338,37 @@
         "exclude": []
     },
     {
+        "name": "Cuti Hari Keputeraan Nabi Muhammad S.A.W. (Maulidur Rasul)",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-10-10",
+        "include": [
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Terengganu"
+        ]
+    },
+    {
         "name": "Hari Deepavali",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-10-24",
         "include": [
             "Johor",
@@ -1083,6 +1395,7 @@
         "name": "Hari Keputeraan Sultan Perak",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-11-04",
         "include": [
             "Perak"
@@ -1109,6 +1422,7 @@
         "name": "Hari Keputeraan Sultan Kelantan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-11-11",
         "include": [
             "Kelantan"
@@ -1135,7 +1449,35 @@
         "name": "Hari Keputeraan Sultan Kelantan",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-11-12",
+        "include": [
+            "Kelantan"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Cuti Hari Keputeraan Sultan Kelantan",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2022-11-13",
         "include": [
             "Kelantan"
         ],
@@ -1161,7 +1503,35 @@
         "name": "Hari Keputeraan Sultan Selangor",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-12-11",
+        "include": [
+            "Selangor"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Terengganu",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ]
+    },
+    {
+        "name": "Cuti Hari Keputeraan Sultan Selangor",
+        "federal_holiday": false,
+        "state_holiday": true,
+        "is_replacement": true,
+        "date": "2022-12-12",
         "include": [
             "Selangor"
         ],
@@ -1187,6 +1557,7 @@
         "name": "Christmas Eve",
         "federal_holiday": false,
         "state_holiday": true,
+        "is_replacement": false,
         "date": "2022-12-24",
         "include": [
             "Sabah"
@@ -1213,6 +1584,7 @@
         "name": "Hari Krismas",
         "federal_holiday": true,
         "state_holiday": false,
+        "is_replacement": false,
         "date": "2022-12-25",
         "include": [
             "Johor",
@@ -1233,5 +1605,32 @@
             "Wilayah Persekutuan Putrajaya"
         ],
         "exclude": []
+    },
+    {
+        "name": "Cuti Hari Krismas",
+        "federal_holiday": true,
+        "state_holiday": false,
+        "is_replacement": true,
+        "date": "2022-12-26",
+        "include": [
+            "Melaka",
+            "Negeri Sembilan",
+            "Pahang",
+            "Perak",
+            "Perlis",
+            "Pulau Pinang",
+            "Sabah",
+            "Sarawak",
+            "Selangor",
+            "Wilayah Persekutuan Kuala Lumpur",
+            "Wilayah Persekutuan Labuan",
+            "Wilayah Persekutuan Putrajaya"
+        ],
+        "exclude": [
+            "Johor",
+            "Kedah",
+            "Kelantan",
+            "Terengganu"
+        ]
     }
 ]

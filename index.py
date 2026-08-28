@@ -4,7 +4,7 @@ import argparse
 import json
 import logging
 import re
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Optional
 
@@ -36,6 +36,56 @@ MALAY_MONTHS = {
     "Mei": "May", "Jun": "June", "Julai": "July", "Ogos": "August",
     "September": "September", "Oktober": "October", "November": "November", "Disember": "December",
 }
+
+# Malay month names indexed by datetime.month (1-12), for formatting computed dates back to "Tarikh" strings
+MALAY_MONTHS_BY_NUMBER = [
+    "Januari", "Februari", "Mac", "April", "Mei", "Jun",
+    "Julai", "Ogos", "September", "Oktober", "November", "Disember",
+]
+
+# Malay day names indexed by datetime.weekday() (Monday=0 .. Sunday=6)
+MALAY_DAYS_BY_WEEKDAY = ["Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad"]
+
+# States with a Friday-Saturday weekend instead of Saturday-Sunday
+FRIDAY_HOLIDAY_STATES = {"Kedah", "Kelantan", "Terengganu"}
+
+# datetime.weekday() values: Monday=0 .. Sunday=6
+SUNDAY = 6
+FRIDAY = 4
+SATURDAY = 5
+STANDARD_WEEKEND_WEEKDAYS = {SATURDAY, SUNDAY}
+FRIDAY_STATE_WEEKEND_WEEKDAYS = {FRIDAY, SATURDAY}
+
+# Which day of the Friday-Saturday weekend actually triggers a replacement day differs per state
+# and is set by each State Authority's own notification (Holidays Act 1951 s.3 proviso), not by
+# the federal default. Confirmed against each state's own primary source:
+# - Kedah: Surat Pejabat SUK Kedah (Ruj. PSU(K)376-1398 Jld.22(53), 2 Dis 2025), "Jadual Hari
+#   Kelepasan Am Negeri Kedah 2026", note (i)/(ii): a holiday on Jumaat is replaced by the next
+#   day; a holiday on Sabtu is NOT replaced.
+# - Kelantan: Kerajaan Negeri Kelantan, Pekeliling Perkhidmatan Bil. 7 Tahun 1996, para 3.2: a
+#   holiday on Jumaat (first weekly-holiday day) gets no cuti ganti; on Sabtu (second day) it is
+#   replaced by the next day.
+# - Terengganu: no primary circular found, but the Saturday-trigger rule is corroborated
+#   empirically - Hari Keputeraan Sultan Terengganu fell on Sabtu 26 Apr 2025 and was reported
+#   with an extra holiday on Ahad 27 Apr 2025, while the same holiday falling on Jumaat 4 Mac
+#   2022 (Hari Ulang Tahun Pertabalan Sultan Terengganu) had no reported replacement.
+# - Johor: had its OWN Friday-Saturday weekend from 1 Jan 2014 (Sultan Ibrahim's decree) until
+#   reverting to Saturday-Sunday on 1 Jan 2025 (Tunku Mahkota Ismail's decree, per mkn.gov.my /
+#   mediadigitaljohor.gov.my / malaymail.com coverage of the reversion). While on Friday-Saturday,
+#   Johor followed the same rule as Kedah: Jumaat triggers a replacement, Sabtu does not (per
+#   reporting on the Nov 2022 Johor cuti-ganti case). See JOHOR_FRIDAY_WEEKEND_LAST_YEAR below.
+STATE_TRIGGER_WEEKDAY_OVERRIDES = {
+    "Kedah": FRIDAY,
+    "Kelantan": SATURDAY,
+    "Terengganu": SATURDAY,
+    "Johor": FRIDAY,
+}
+
+# Last calendar year Johor still used the Friday-Saturday weekend (it reverted on 1 Jan 2025)
+JOHOR_FRIDAY_WEEKEND_LAST_YEAR = 2024
+
+# Suffix denoting a second/third day of a multi-day holiday (e.g. "Hari Raya Puasa (Hari Kedua)")
+MULTI_DAY_SUFFIX_PATTERN = re.compile(r"\s*\(Hari (?:Kedua|Ketiga|Keempat)\)\s*$")
 
 # Predefined dictionary for translations
 TRANSLATIONS = {
@@ -207,6 +257,101 @@ def parse_tarikh_to_iso(tarikh: Optional[str], year: str) -> Optional[str]:
         return None
 
 
+def state_has_friday_weekend(state: str, year: int) -> bool:
+    if state == "Johor":
+        return year <= JOHOR_FRIDAY_WEEKEND_LAST_YEAR
+    return state in FRIDAY_HOLIDAY_STATES
+
+
+def state_weekend_weekdays(state: str, year: int) -> set:
+    return FRIDAY_STATE_WEEKEND_WEEKDAYS if state_has_friday_weekend(state, year) else STANDARD_WEEKEND_WEEKDAYS
+
+
+def state_trigger_weekday(state: str, year: int) -> int:
+    if not state_has_friday_weekend(state, year):
+        return SUNDAY
+    return STATE_TRIGGER_WEEKDAY_OVERRIDES.get(state, FRIDAY)
+
+
+def strip_to_root_name(name: str) -> str:
+    return MULTI_DAY_SUFFIX_PATTERN.sub("", name).strip()
+
+
+def compute_replacement_holidays(df: pd.DataFrame, year: str, headers: list) -> pd.DataFrame:
+    """Compute "Cuti <holiday>" replacement-day rows under the Holidays Act 1951 s.3: a holiday
+    that falls on a state's trigger day (see STATE_TRIGGER_WEEKDAY_OVERRIDES: Sunday by default,
+    Friday for Kedah, Saturday for Kelantan/Terengganu, and Friday for Johor for years up to and
+    including JOHOR_FRIDAY_WEEKEND_LAST_YEAR) moves to the next day that isn't itself a
+    weekend day or an existing (original, gazetted) holiday for that state. A replacement day is
+    never itself treated as an obstacle: if two holidays share the same trigger date (e.g. Hari
+    Thaipusam and Hari Wilayah Persekutuan both on Ahad), both of
+    their replacement days land on the same next working day rather than cascading past each other -
+    a replacement day cannot force another replacement day further out."""
+    original_holiday_dates = {state: set() for state in STATE_NAMES}
+    parsed_rows = []
+    for _, row in df.iterrows():
+        date_str = parse_tarikh_to_iso(row["Tarikh"], year)
+        if date_str is None:
+            continue
+        date = datetime.strptime(date_str, "%Y-%m-%d").date()
+        included_states = [state for state in STATE_NAMES if row[state] == "/"]
+        for state in included_states:
+            original_holiday_dates[state].add(date)
+        parsed_rows.append((row, date, included_states))
+
+    parsed_rows.sort(key=lambda item: item[1])
+
+    grouped = {}
+    for row, date, included_states in parsed_rows:
+        triggered_states = [s for s in included_states if date.weekday() == state_trigger_weekday(s, int(year))]
+        if not triggered_states:
+            continue
+
+        root_name = strip_to_root_name(row["Hari Kelepasan Am"])
+        statuses = set(re.findall(r"\((P|N)\)", row["Status"]))
+
+        for state in triggered_states:
+            candidate = date + timedelta(days=1)
+            weekend = state_weekend_weekdays(state, int(year))
+            while candidate.weekday() in weekend or candidate in original_holiday_dates[state]:
+                candidate += timedelta(days=1)
+
+            if candidate.year != int(year):
+                logger.warning(
+                    "Skipping replacement for %r (%s) in %s: computed date %s falls outside %s",
+                    root_name, state, year, candidate, year,
+                )
+                continue
+
+            entry = grouped.setdefault((root_name, candidate), {"states": set(), "statuses": set()})
+            entry["states"].add(state)
+            entry["statuses"].update(statuses)
+
+    if not grouped:
+        return pd.DataFrame(columns=headers)
+
+    new_rows = []
+    for (root_name, replacement_date), info in grouped.items():
+        if info["statuses"] == {"P", "N"}:
+            status = "(P)/(N)"
+        elif "P" in info["statuses"]:
+            status = "(P)"
+        else:
+            status = "(N)"
+
+        row_dict = {header: None for header in headers}
+        row_dict["Hari Kelepasan Am"] = f"Cuti {root_name}"
+        row_dict["Status"] = status
+        row_dict["Tarikh"] = f"{replacement_date.day} {MALAY_MONTHS_BY_NUMBER[replacement_date.month - 1]}"
+        row_dict["Hari"] = MALAY_DAYS_BY_WEEKDAY[replacement_date.weekday()]
+        for state in info["states"]:
+            row_dict[state] = "/"
+        row_dict["Is Replacement"] = True
+        new_rows.append(row_dict)
+
+    return pd.DataFrame(new_rows).reindex(columns=headers, fill_value=None)
+
+
 def transform_to_json(df: pd.DataFrame, year: str) -> list:
     records = []
     for _, row in df.iterrows():
@@ -216,6 +361,7 @@ def transform_to_json(df: pd.DataFrame, year: str) -> list:
             "name": row["Hari Kelepasan Am"],
             "federal_holiday": "P" in status,
             "state_holiday": "N" in status,
+            "is_replacement": bool(row["Is Replacement"]),
             "date": date,
             "include": sorted([state for state in STATE_NAMES if row[state] == "/"]),
             "exclude": sorted([state for state in STATE_NAMES if row[state] != "/"]),
@@ -262,6 +408,7 @@ def create_table_statement() -> str:
         `name_en` VARCHAR(255) NOT NULL,
         `federal_holiday` TINYINT(1) NOT NULL,
         `state_holiday` TINYINT(1) NOT NULL,
+        `is_replacement` TINYINT(1) NOT NULL DEFAULT 0,
         `date` DATE,
         `include_states` JSON,
         `exclude_states` JSON,
@@ -282,13 +429,13 @@ def create_states_table_statement() -> str:
     """
 
 
-def generate_state_inserts(state_ids: dict) -> str:
+def generate_state_inserts(state_ids: dict, year: str) -> str:
     sorted_state_names = sorted(zip(STATE_NAMES, STATE_NAMES_EN))
     values = []
     for state_name_ms, state_name_en in sorted_state_names:
         stars_letter = STARS_LETTER_ASSIGN.get(state_name_ms)
         stars_letter_sql = f'"{stars_letter}"' if stars_letter else "NULL"
-        is_friday_holiday = 1 if state_name_ms in ("Terengganu", "Kelantan", "Kedah") else 0
+        is_friday_holiday = 1 if state_has_friday_weekend(state_name_ms, int(year)) else 0
         values.append(
             f'({state_ids[state_name_ms]}, "{state_name_ms}", "{state_name_en}", {stars_letter_sql}, {is_friday_holiday})'
         )
@@ -327,24 +474,28 @@ def generate_mysql_inserts(df: pd.DataFrame, year: str, state_ids: dict) -> str:
         status = row["Status"]
         federal_holiday = 1 if "P" in status else 0
         state_holiday = 1 if "N" in status else 0
+        is_replacement = 1 if row["Is Replacement"] else 0
 
         include_states = sorted(state_ids[state] for state in STATE_NAMES if row[state] == "/")
         exclude_states = sorted(state_ids[state] for state in STATE_NAMES if row[state] != "/")
 
         malay_name = row["Hari Kelepasan Am"]
-        english_name = translate_to_english(malay_name)
+        if is_replacement and malay_name.startswith("Cuti "):
+            english_name = translate_to_english(malay_name[len("Cuti "):]) + " Holiday"
+        else:
+            english_name = translate_to_english(malay_name)
 
         include_states_json = json.dumps(include_states)
         exclude_states_json = json.dumps(exclude_states)
 
         values.append(
-            f'("{malay_name}", "{english_name}", {federal_holiday}, {state_holiday}, '
+            f'("{malay_name}", "{english_name}", {federal_holiday}, {state_holiday}, {is_replacement}, '
             f'"{date}", \'{include_states_json}\', \'{exclude_states_json}\')'
         )
 
     joined_values = ',\n    '.join(values)
     return f"""
-    INSERT IGNORE INTO `tbl_holidays` (`name_ms`, `name_en`, `federal_holiday`, `state_holiday`, `date`, `include_states`, `exclude_states`)
+    INSERT IGNORE INTO `tbl_holidays` (`name_ms`, `name_en`, `federal_holiday`, `state_holiday`, `is_replacement`, `date`, `include_states`, `exclude_states`)
     VALUES
     {joined_values};
     """
@@ -370,8 +521,15 @@ def extract_and_save_tables(pdf_path: Path, year: str, output_dir: Path) -> None
 
     all_df = pd.concat(all_table, ignore_index=True)
     all_df = merge_duplicates(all_df)
+    all_df["Is Replacement"] = False
+
+    headers_with_replacement = TABLE_HEADERS + ["Is Replacement"]
+    replacement_df = compute_replacement_holidays(all_df, year, headers_with_replacement)
+    all_df = pd.concat([all_df, replacement_df], ignore_index=True)
+
     all_df = order_by_tarikh_status_name(all_df, year)
-    all_df = reorder_columns_to_original(all_df, TABLE_HEADERS)
+    all_df = reorder_columns_to_original(all_df, headers_with_replacement)
+    all_df["Is Replacement"] = all_df["Is Replacement"].fillna(False).astype(bool)
     all_df = renumber_bil(all_df)
 
     year_dir = output_dir / year
@@ -387,7 +545,7 @@ def extract_and_save_tables(pdf_path: Path, year: str, output_dir: Path) -> None
     logger.info("JSON saved to %s", json_path)
 
     state_ids = generate_state_ids()
-    state_inserts = generate_state_inserts(state_ids)
+    state_inserts = generate_state_inserts(state_ids, year)
     mysql_inserts = generate_mysql_inserts(all_df, year, state_ids)
     create_table_sql = create_table_statement()
     create_states_table_sql = create_states_table_statement()
