@@ -34,6 +34,10 @@ def test_parse_tarikh_to_iso(tarikh, year, expected):
     assert index.parse_tarikh_to_iso(tarikh, year) == expected
 
 
+def test_resolve_pdf_url_2027_special_case():
+    assert index.resolve_pdf_url(2027) == "https://www.kabinet.gov.my/storage/2026/08/HKA_2027.pdf"
+
+
 def test_resolve_pdf_url_2026_special_case():
     assert index.resolve_pdf_url(2026) == "https://www.kabinet.gov.my/storage/2025/08/HKA-2026.pdf"
 
@@ -357,3 +361,18 @@ def test_generate_mysql_inserts_uses_root_name_translation_for_replacement_rows(
 
     assert '"Cuti Hari Raya Puasa", "Hari Raya Aidilfitri Holiday"' in sql
     assert ", 1, " in sql
+
+
+def test_table_from_layout_reads_2027_pdf_without_tick_characters():
+    pdfplumber = pytest.importorskip("pdfplumber")
+    with pdfplumber.open("hka_2027.pdf") as pdf:
+        rows = index.table_from_layout(pdf.pages[3])[1:] + index.table_from_layout(pdf.pages[4])[1:]
+    by_bil = {row[0]: row for row in rows}
+    # States apply unless the cell has a "-": Tahun Baharu is off in Johor, Kedah, Kelantan, Perlis and Terengganu.
+    new_year = by_bil["1"]
+    assert new_year[1:4] == ["Tahun Baharu", "(N)", "1 Januari"]
+    assert [s for s, v in zip(index.STATE_NAMES, new_year[5:]) if not v] == ["Johor", "Kedah", "Kelantan", "Perlis", "Terengganu"]
+    # A long name spilling over the Status and Tarikh cells stays in its own cell.
+    hol = by_bil["27"]
+    assert hol[1].endswith("ibni Almarhum Sultan Abu Bakar")
+    assert hol[2:4] == ["(N)", "22 Mei"]

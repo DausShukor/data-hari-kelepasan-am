@@ -155,6 +155,8 @@ def _build_session() -> requests.Session:
 
 
 def resolve_pdf_url(year: int) -> str:
+    if year == 2027:
+        return "https://www.kabinet.gov.my/storage/2026/08/HKA_2027.pdf"
     if year == 2026:
         return "https://www.kabinet.gov.my/storage/2025/08/HKA-2026.pdf"
     if 2023 <= year <= 2025:
@@ -218,11 +220,59 @@ def merge_duplicates(df: pd.DataFrame) -> pd.DataFrame:
     })
 
 
+def table_from_layout(page) -> list:
+    """Rebuild the table for PDFs whose ticks are not text (2027 on): a state
+    applies unless its cell has a "-" in that row. Cell text is read as runs in
+    drawing order (split where the text goes back left or jumps a gap), so a
+    long name spilling into the next cells (2027's "...ibni Almarhum Sultan Abu
+    Bakar" over "22 Mei") stays with its own cell."""
+    found = page.find_table()
+    if not found:
+        return []
+    header = found.extract()[0]
+    main_rows = [row for row in found.rows
+                 if row.cells[0] and (page.crop(row.cells[0]).extract_text() or "").strip().isdigit()]
+    rows = [header]
+    for index, row in enumerate(main_rows):
+        top = row.bbox[1]
+        bottom = main_rows[index + 1].bbox[1] if index + 1 < len(main_rows) else found.bbox[3]
+        columns = [(cell[0], cell[2]) for cell in row.cells]
+        chars = [c for c in page.chars if top <= c["top"] < bottom]
+
+        def column_of(char):
+            middle = (char["x0"] + char["x1"]) / 2
+            return next((k for k, (x0, x1) in enumerate(columns) if x0 <= middle < x1), None)
+
+        runs, run = [], []
+        for char in chars:
+            # A new run when the text goes back left or jumps across a gap.
+            if run and (char["x0"] < run[-1]["x0"] - 1 or char["x0"] - run[-1]["x1"] > 3):
+                runs.append(run)
+                run = []
+            run.append(char)
+        if run:
+            runs.append(run)
+
+        text_columns = len(columns) - len(STATE_NAMES)
+        texts = [[] for _ in range(text_columns)]
+        for run in runs:
+            first = next((c for c in run if c["text"].strip()), None)
+            k = column_of(first) if first else None
+            if k is not None and k < text_columns:
+                texts[k].append("".join(c["text"] for c in run).strip())
+        dashes = {column_of(c) for c in chars if c["text"] == "-"}
+        rows.append([" ".join(t for t in cell if t) for cell in texts]
+                    + ["" if k in dashes else "\u221a" for k in range(text_columns, len(columns))])
+    return rows
+
+
 def extract_table_with_checkmarks(page, page_number: int, headers: list) -> pd.DataFrame:
     treat_newlines_as_rows = page_number in (1, 2, 3)
     table = page.extract_table()
     if not table:
         return pd.DataFrame(columns=headers)
+    if not any(ord(char["text"][:1] or " ") > 127 for char in page.chars):
+        table = table_from_layout(page)
 
     df = pd.DataFrame(table[1:], columns=headers[:len(table[0])])
     df = df.reindex(columns=headers, fill_value=None)
